@@ -1,0 +1,6 @@
+{
+  "name": "MEDSIM — Virtual Clinical Simulator",
+  "description": "Multilingual hospital-grade clinical simulation platform in Azerbaijani and Turkish for medical students, interns, residents, and physicians.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
